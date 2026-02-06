@@ -1,0 +1,12 @@
+node_modules
+.env
+.DS_Store
+dist
+build
+.cache
+.parcel-cache
+.vite
+.next
+coverage
+npm-debug.log
+*.bak
